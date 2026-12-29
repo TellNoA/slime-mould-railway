@@ -1,0 +1,6 @@
+{
+  "practice_score": "75.0 - real railway beaten in 5 of 5 cities",
+  "how": "A minimum spanning tree over the 50 peaks, then greedy Delaunay edges chosen by detour cut per km until mean detour <= 1.35, greedy chords that remove stranding bridges, greedy short branches covering people until 75% live within 1 km of track, then drop every edge whose removal keeps all three targets.",
+  "biggest_saving": "Starting from the MST and adding only the edges with the best detour-cut per km instead of pruning a full Delaunay mesh (Berlin backbone 227 km vs 674 km).",
+  "where_it_fails": "A hidden city whose real railway covers more than ~75% of people within 1 km, or whose counted peaks are so unevenly spread that the all-50-peak detour target runs out of margin."
+}
